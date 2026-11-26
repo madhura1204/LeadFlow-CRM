@@ -1,0 +1,13 @@
+# Environment and secrets
+.env
+
+# Temporary setup and testing files
+setup_admin.php
+test_db.php
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
